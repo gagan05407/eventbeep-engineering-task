@@ -1,0 +1,11 @@
+# Personal learning guide (must never be committed or pushed)
+MY_LEARNING_GUIDE.md
+
+# Python & tooling caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+.env
